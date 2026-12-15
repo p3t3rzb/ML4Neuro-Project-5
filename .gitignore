@@ -16,3 +16,6 @@ pyenv/
 
 # macOS
 .DS_Store
+# Local docs
+PROJECT.md
+project_overview.pdf
